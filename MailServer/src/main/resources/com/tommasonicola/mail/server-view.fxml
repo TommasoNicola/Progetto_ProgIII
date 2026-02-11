@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.tommasonicola.mail.controller.ServerController"
+      spacing="10"
+      style="-fx-background-color: #f4f4f4;">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Intestazione -->
+    <HBox alignment="CENTER" style="-fx-background-color: #2196F3; -fx-background-radius: 5;">
+        <padding>
+            <Insets top="15" right="15" bottom="15" left="15"/>
+        </padding>
+        <Label text="MAIL SERVER - LOG EVENTI" textFill="white">
+            <font>
+                <Font name="System Bold" size="18"/>
+            </font>
+        </Label>
+    </HBox>
+
+    <!-- Area log -->
+    <VBox VBox.vgrow="ALWAYS">
+        <Label text="Eventi del server:" style="-fx-font-weight: bold;">
+            <font>
+                <Font size="12"/>
+            </font>
+        </Label>
+
+        <TextArea fx:id="logTextArea"
+                  editable="false"
+                  wrapText="true"
+                  VBox.vgrow="ALWAYS"
+                  style="-fx-font-family: 'Courier New'; -fx-font-size: 11px;">
+            <VBox.margin>
+                <Insets top="5"/>
+            </VBox.margin>
+        </TextArea>
+    </VBox>
+
+    <!-- Footer informativo -->
+    <HBox alignment="CENTER" spacing="5" style="-fx-background-color: #e0e0e0; -fx-background-radius: 5;">
+        <padding>
+            <Insets top="10" right="10" bottom="10" left="10"/>
+        </padding>
+        <Label text="Server in ascolto sulla porta 8080" style="-fx-font-size: 11px; -fx-text-fill: #666;"/>
+    </HBox>
+
+</VBox>
